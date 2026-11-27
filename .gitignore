@@ -1,0 +1,12 @@
+# never commit cohort data or outputs derived from participant records
+data/
+out/
+parts/
+results/
+*.csv
+*.pkl
+*.xls
+*.xlsx
+*.sav
+*.dta
+__pycache__/
