@@ -43,6 +43,11 @@ Python 3.11 with pandas, numpy, scipy, statsmodels, matplotlib and jdatetime.
 
 `<exports>` is the folder of cohort exports and `<project>` the working folder.
 
+## Full working pipeline
+
+`pipeline/` holds every script used to build the data sets, verify the results, run all analyses and assemble the
+manuscript packages. `CONTINUE.md` explains the folder layout and run order.
+
 ## Licence
 
 MIT (see `LICENSE`).

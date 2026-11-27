@@ -1,0 +1,270 @@
+{
+ "andersen1995": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     11
+    ]
+   ],
+   "date-time": "2026-11-11T14:12:45Z",
+   "timestamp": 1794406365102,
+   "version": "4.9.0"
+  },
+  "reference-count": 0,
+  "publisher": "SAGE Publications",
+  "issue": "1",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Journal of Health and Social Behavior"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1995,
+     3
+    ]
+   ]
+  },
+  "DOI": "10.2307/2137284",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2006,
+     5,
+     7
+    ]
+   ],
+   "date-time": "2006-05-07T22:51:10Z",
+   "timestamp": 1147042270000
+  },
+  "page": "1",
+  "source": "Crossref",
+  "is-referenced-by-count": 7786,
+  "title": [
+   "Revisiting the Behavioral Model and Access to Medical Care: Does it Matter?"
+  ],
+  "prefix": "10.1177",
+  "volume": "36",
+  "author": [
+   {
+    "given": "Ronald M.",
+    "family": "Andersen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "179",
+  "container-title": [
+   "Journal of Health and Social Behavior"
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2011,
+     8,
+     23
+    ]
+   ],
+   "date-time": "2011-08-23T07:32:02Z",
+   "timestamp": 1314084722000
+  },
+  "score": 74.102806,
+  "resource": {
+   "primary": {
+    "URL": "http://www.jstor.org/stable/2137284?origin=crossref"
+   }
+  },
+  "issued": {
+   "date-parts": [
+    [
+     1995,
+     3
+    ]
+   ]
+  },
+  "references-count": 0,
+  "journal-issue": {
+   "issue": "1",
+   "published-print": {
+    "date-parts": [
+     [
+      1995,
+      3
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.2307/2137284",
+  "ISSN": [
+   "0022-1465"
+  ],
+  "issn-type": [
+   {
+    "value": "0022-1465",
+    "type": "print"
+   }
+  ],
+  "published": {
+   "date-parts": [
+    [
+     1995,
+     3
+    ]
+   ]
+  }
+ },
+ "aday1974": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     3
+    ]
+   ],
+   "date-time": "2026-11-03T06:21:34Z",
+   "timestamp": 1793686894578,
+   "version": "4.5.1"
+  },
+  "reference-count": 0,
+  "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+  "issue": "7",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Medical Care"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1978,
+     7
+    ]
+   ]
+  },
+  "DOI": "10.1097/00005650-197807000-00001",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2006,
+     9,
+     6
+    ]
+   ],
+   "date-time": "2006-09-06T04:55:00Z",
+   "timestamp": 1157518500000
+  },
+  "page": "533-546",
+  "source": "Crossref",
+  "is-referenced-by-count": 345,
+  "title": [
+   "Access to Medical Care in the U.S.: Realized and Potential"
+  ],
+  "prefix": "10.1097",
+  "volume": "16",
+  "author": [
+   {
+    "given": "Ronald",
+    "family": "Andersen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lu Ann",
+    "family": "Aday",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "276",
+  "container-title": [
+   "Medical Care"
+  ],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.ovid.com/00005650-197807000-00001",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     4
+    ]
+   ],
+   "date-time": "2026-08-04T15:46:58Z",
+   "timestamp": 1785858418000
+  },
+  "score": 41.077583,
+  "resource": {
+   "primary": {
+    "URL": "https://www.ovid.com/00005650-197807000-00001"
+   }
+  },
+  "subtitle": [
+   ""
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1978,
+     7
+    ]
+   ]
+  },
+  "references-count": 0,
+  "journal-issue": {
+   "issue": "7"
+  },
+  "URL": "https://doi.org/10.1097/00005650-197807000-00001",
+  "ISSN": [
+   "0025-7079"
+  ],
+  "issn-type": [
+   {
+    "value": "0025-7079",
+    "type": "print"
+   }
+  ],
+  "published": {
+   "date-parts": [
+    [
+     1978,
+     7
+    ]
+   ]
+  }
+ }
+}
