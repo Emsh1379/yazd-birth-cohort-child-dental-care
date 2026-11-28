@@ -46,6 +46,12 @@ Run Python with `python -P` (so user site-packages such as statsmodels are found
 
 To change the manuscript text, edit `pmr/p02_text.py` and rerun `p03` → `p04` → `word_steps.ps1`.
 
+## Other studies (`other_studies/`)
+
+Code for related cohort papers, one folder per study (see README). The JEBDP scripts were rebuilt from the submitted code PDF:
+`python -I pipeline/tools/pdf2py.py <Supplementary_analysis_code.pdf> <out folder>` (wrapped lines rejoined with tokenizer rules;
+all 11 files parse; not yet test-run on data). Their inputs are `./obj1nc/` and `./objdiet/` working folders of that study.
+
 ## Status (28 November 2026)
 
 - Submitted to Preventive Medicine Reports as a Research paper (section: Social Determinants of Health).

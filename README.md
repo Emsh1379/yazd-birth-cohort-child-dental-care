@@ -48,6 +48,20 @@ Python 3.11 with pandas, numpy, scipy, statsmodels, matplotlib and jdatetime.
 `pipeline/` holds every script used to build the data sets, verify the results, run all analyses and assemble the
 manuscript packages. `CONTINUE.md` explains the folder layout and run order.
 
+## Other studies from the same cohort
+
+`other_studies/` holds the code of related analyses of the Yazd site of the PERSIAN Birth Cohort, one folder per study:
+
+| Folder | Study |
+|---|---|
+| `maternal_oral_health_ml_screening_JEBDP/` | Oral health behaviors, plain-water intake, unmet dental need and machine-learning screening in pregnancy. Rebuilt from the code listing (PDF) with `pipeline/tools/pdf2py.py`; every file passes a Python syntax check, but line breaks inside comments may differ from the originals. |
+| `maternal_water_oral_health/` | Plain-water intake in pregnancy and maternal oral health (cross-sectional and longitudinal) |
+| `child_dental_treatment_original_IDJ/` | First version of the child dental-treatment analysis and its manuscript builders |
+| `maternal_diet_quality/` | Maternal diet quality in pregnancy |
+| `early_analyses_figures/` | Early exploratory analyses and figures |
+
+The data are not included for any study.
+
 ## Licence
 
 MIT (see `LICENSE`).
